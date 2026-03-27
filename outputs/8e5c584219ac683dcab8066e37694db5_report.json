@@ -1,0 +1,26 @@
+{
+  "video_name": "8e5c584219ac683dcab8066e37694db5.mp4",
+  "total_count": 11,
+  "violations": {
+    "hands_off_head": 3,
+    "insufficient_range": 0,
+    "incomplete_landing": 0
+  },
+  "parameters": {
+    "angle_up_threshold": 90,
+    "angle_down_threshold": 160,
+    "range_threshold": 80,
+    "hand_detection_offset_ratio": 0.2,
+    "shoulder_landing_ratio": 0.95,
+    "consecutive_frames_for_switch": 3,
+    "draw_annotations": true
+  },
+  "meta": {
+    "fps": 30.0,
+    "frame_count": 980,
+    "valid_pose_frames": 980,
+    "skipped_frames": 0,
+    "annotated_writer_ready": true,
+    "annotated_writer_codec": "mp4v"
+  }
+}

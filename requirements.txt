@@ -1,0 +1,6 @@
+# 0.10.31+ 的 PyPI wheel 已移除 solutions API，本项目仍使用 mp.solutions.pose
+mediapipe==0.10.14
+opencv-python
+numpy
+gradio
+imageio-ffmpeg
